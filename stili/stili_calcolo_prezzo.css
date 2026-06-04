@@ -1,0 +1,201 @@
+body{
+    background-color: seagreen;
+	font-family: sans-serif;
+}
+.item1 { 
+    grid-area: header;
+    background-color: white;
+    border-radius: 5px;
+}
+.item1 img{
+    height: 95px; 
+    width: 150px;
+    margin: 8px;
+	float: left;
+	display: inline-block;
+}
+.item1 ul{
+	text-align: right;
+	float: right;
+	margin: 15px 20px 0 0;
+	font-size: 12px;
+	font-weight: bold;
+	display: inline-block;
+}
+.item1 ul li{
+	display: inline;
+}
+.item1 h2{
+	display: inline-block;
+    margin: 38px 0 0 0;
+	text-shadow: 2px 1px 0 #ccffcc;
+	font-size: 35px;
+}
+.item2 { 
+    grid-area: nav; 
+    background-color: black;
+    color: white;
+}
+.item2 ul{
+    margin: auto;
+    text-align: center;
+}
+.item2 ul li{
+    display: inline;
+}
+.item2 li button{
+    margin: 0;
+    padding: 18px 10px 18px 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: inherit;
+    cursor: pointer;
+}
+.item2 li button:hover{
+    background-color: gray;
+}
+.riservata{
+    float: right;
+    background-color: gray;
+}
+.riservata:hover{
+    background-color: silver;
+}
+.item3 { 
+    grid-area: left; 
+    background-color: black;
+    color: white;
+}
+.item3 img{
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+.item4 { 
+    grid-area: main; 
+    background-color: white;
+	font-family: helvetica;
+	overflow: auto;
+	border-radius: 5px;
+	padding: 20px;
+}
+.item4 h2{
+	margin: 15px auto 15px 20px;
+	font-size: 35px;
+}
+.item4 div{
+	display: inline-block;
+	width: 94%;
+	height: 600px;
+	margin: 10px;
+	background-color: #C5C6D0;
+	border-radius: 10px;
+	padding: 10px;
+}
+.item4 img{
+	width: 480px;
+	height: 360px;
+	border-radius: 10px;
+}
+.item4 form{
+	float: right;
+	height: 380px;
+	width: 24%;
+	color: black;
+	font-size: 20px;
+	background-color: #9897A9;
+	display: inline-block;
+	margin: 20px 30px 0 15px;
+	border-radius: 10px;
+	padding: 10px;
+}
+.item4 input,label{
+	height: 30px;
+	width: 90%;
+	border-radius: 5px;
+	margin: 4px;
+}
+.item4 input[type=submit]{
+	background-color: gold;
+	font-size: 14px;
+	font-weight: bold;
+	cursor: pointer;
+}
+.item4 form ul{
+	text-align: center;
+	padding: 5px;
+	font-family: cambria;
+	list-style-type: none;
+}
+
+.item4 p{
+	width: 65%;
+	font-family: cambria;
+	margin: 5px;
+}
+.item5 { 
+    grid-area: right; 
+    background-color: black;
+    color: white;
+}
+.item5 img{
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+.item6 { 
+    grid-area: aside; 
+    background-color: white; 
+	border-radius: 35px;
+}
+.item6 li{
+	display: inline-block;
+	margin: 18px;
+}
+.item6 a{
+	font-weight: bold;
+	font-family: sans-serif;
+	color: gray;
+	text-decoration: none;
+}
+.item6 a:hover{
+	color: black;
+}	
+.item7 {
+    grid-area: footer; 
+    background-color: black;
+    color: gray;
+	border-radius: 5px;
+}
+.item7 ul{
+	margin: 8px auto;
+	text-align: center;
+}
+.item7 ul li{
+	padding: 8px;
+	font-weight: bold;
+	font-size: 12px;
+	display: inline;
+}
+.item7 h6{
+	text-align: center;
+	margin: 8px auto;
+	font-weight: bold;
+	font-size: 15px;
+}
+.grid-container {
+    display: grid;
+    width: 100%;
+    grid-template-rows: 115px 50px 400px auto 170px 80px;
+    grid-template-columns: 19% 61% 19%;
+    grid-template-areas:
+      'header header header'
+      'nav nav nav'
+      'left main right'
+	  '. main .'
+	  'aside aside aside'
+      'footer footer footer';
+    grid-gap: 5px;
+    padding: 2px;
+}
